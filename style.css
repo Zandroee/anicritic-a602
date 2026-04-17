@@ -1,0 +1,317 @@
+* {
+    margin: 0;
+}
+
+body {
+    font-family: "Playfair", serif;
+}
+
+.navbar {
+    width: 100%;
+    height: 70px;
+    background-color: #D72B2B;
+}
+
+.navbar-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-family: "Barlow", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+    color: #fff;
+    padding: 0 30px;
+    height: 100%;
+}
+
+.logo-container{
+    flex: 18;
+}
+
+.logo{
+    color: #fff;
+    font-family: "Playfair", serif;
+    font-style: italic;
+    font-size: 40px;
+}
+
+.menu-list{
+    display: flex;
+    list-style: none;
+}
+
+.menu-list-item{
+    margin-right: 100px;
+}
+
+.search-icon{
+    filter: invert(1) sepia(1) saturate(5) hue-rotate(200deg);
+}
+
+.login-container {
+  display: inline-block;
+  background-color: #ffffff;
+  color: #D72B2B;
+  font-weight: 600;
+  text-transform: uppercase;
+  padding: 10px 20px;
+  border-radius: 6px;
+  font-size: 13px;
+  letter-spacing: 0.5px; 
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.login-container:hover {
+  background-color: #c62828;
+}
+
+.menu-container
+{
+    flex: 1;
+}
+.search-container{
+    flex: 2;
+}
+
+.hero {
+  background-color: #F5F0E8;
+  text-align: center;
+  padding: 140px 20px 160px;
+}
+
+.hero h1 {
+  font-family: "Playfair", serif;
+  font-size: 140px;
+  line-height: 1.1;
+  color: #222;
+  margin-bottom: 14px;
+  font-weight: 600;
+}
+
+.hero::before {
+  font-family: "Noto Serif JP", serif;
+  content: "アニメ";
+  position: absolute;
+  font-size: 300px;
+  color: rgba(0,0,0,0.03);
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+}
+
+.hero .highlight {
+  color: #D72B2B;
+  font-style: italic;
+}
+
+.subtitle {
+  max-width: 640px;
+  margin: 0 auto 50px;
+  color: #6b6b6b;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.cta {
+  background-color: #1f2933;
+  color: white;
+  padding: 14px 28px;
+  border: none;
+  border-radius: 6px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.middle-bar {
+  width: 100%;
+  background-color: #D72B2B;
+  overflow: hidden;
+}
+
+.middle-bar-container {
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  gap: clamp(8px, 2vw, 40px);
+  padding: 8px 12px;
+
+  font-family: Arial, sans-serif;
+  font-size: clamp(10px, 1.2vw, 14px);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: clamp(0.5px, 0.2vw, 1px);
+
+  white-space: nowrap;
+}
+
+.middle-bar .item {
+  white-space: nowrap;
+}
+
+.middle-bar .separator {
+  opacity: 0.9;
+  font-size: clamp(8px, 1vw, 12px);
+}
+
+.bottom-hero {
+  background: #F5F0E8;
+  padding: 60px 80px;
+  max-width: 100%;
+  overflow-x: hidden;
+  box-sizing: border-box;
+  padding: clamp(20px, 5vw, 80px);
+
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 40px;
+}
+
+.column {
+  position: relative;
+  padding: 0 20px;
+}
+
+.column:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  top: 60px;
+  height: 80%;
+  width: 1px;
+  background: #b8a98f;
+}
+
+.column h2 {
+  font-size: clamp(28px, 5vw, 70px);
+  font-weight: 600;
+  color: #222;
+}
+
+.column h2 span {
+  display: block;
+  color: #d72b2b;
+  font-style: italic;
+  font-weight: 700;
+}
+
+.card {
+  margin-top: 30px;
+  position: relative;
+}
+
+.card img {
+  width: 100%;
+  max-width: clamp(160px, 20vw, 260px);
+  height: auto;
+  display: block;
+}
+
+.badge {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background: #d72b2b;
+  color: #fff;
+  font-size: 15px;
+  padding: 4px 8px;
+  font-weight: bold;
+}
+
+.rating {
+  position: absolute;
+  bottom: 10px;
+  left: 10px;
+  font-weight: bold;
+  font-size: 18px;
+  color: #fff;
+}
+
+.card h3 {
+  margin-top: 10px;
+  font-size: clamp(18px, 2.5vw, 30px);
+}
+
+.meta {
+  font-size: 15px;
+  color: #777;
+}
+
+.tags {
+  margin-top: 6px;
+}
+
+.tags span {
+  font-size: clamp(10px, 1.5vw, 20px);
+  border: 1px solid #aaa;
+  padding: 2px 6px;
+  margin-right: 4px;
+}
+
+.view-all {
+  display: inline-block;
+  margin-top: 20px;
+  font-size: clamp(12px, 1.5vw, 20px);
+  text-decoration: none;
+  color: #000;
+  border-bottom: 1px solid #000;
+}
+
+.footer-bar {
+  background: #d72b2b;
+  color: #fff;
+  padding: 40px 60px 20px;
+  font-family: "Barlow", sans-serif;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 120px;
+  text-align: left;
+}
+
+.footer-left,
+.footer-right {
+  text-align: center;
+}
+
+.footer-left h3 {
+  margin-bottom: 10px;
+  font-size: 18px;
+}
+
+.footer-left p {
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.footer-right h4 {
+  margin-bottom: 10px;
+  font-size: 16px;
+}
+
+.footer-right a {
+  display: block;
+  color: #fff;
+  text-decoration: none;
+  font-size: 14px;
+  margin-bottom: 5px;
+}
+
+.footer-right a:hover {
+  text-decoration: underline;
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 30px;
+  font-size: 14px;
+  font-weight: 600;
+}
